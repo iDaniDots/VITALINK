@@ -18,5 +18,5 @@ Aplicación móvil desarrollada en **Flutter** para la capacitación interactiva
 
 1. Clona el repositorio:
    ```bash
-   git clone [https://github.com/iDaniDots/VITALINK.git](https://github.com/iDaniDots/VITALINK.git)
+ git clone https://github.com/iDaniDots/VITALINK.git
    cd VITALINK
