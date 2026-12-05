@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "170084244018",
+    "project_id": "vitalink-9564a",
+    "storage_bucket": "vitalink-9564a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170084244018:android:f635696436b6f972973a2b",
+        "android_client_info": {
+          "package_name": "com.example.auxilio_pmv"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "170084244018-9d5tq7rrjmv8mgdtmrvfvgruautgqc6i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.auxilio_pmv",
+            "certificate_hash": "837c102a9a2e25e6cce0eff51b83e37bfaa44bbe"
+          }
+        },
+        {
+          "client_id": "170084244018-96chh3gpln2ivnn4i4jul944527tq6ru.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBO97mqabDKcc-hohUZB38W3_iYEdoMckM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "170084244018-96chh3gpln2ivnn4i4jul944527tq6ru.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

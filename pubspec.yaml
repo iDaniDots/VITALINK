@@ -1,0 +1,24 @@
+name: auxilio_pmv
+description: PMV educativo de RCP y torceduras con muñeco de trapo.
+publish_to: none
+version: 0.11.1+17
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_blue_plus: 1.36.8
+  firebase_core: ^4.2.0
+  firebase_auth: ^6.1.1
+  google_sign_in: ^7.2.0
+  shared_preferences: ^2.3.2
+  flutter_tts: ^4.2.5
+  url_launcher: ^6.3.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/illustrations/
+    - assets/branding/
